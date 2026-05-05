@@ -1,8 +1,11 @@
 package base;
 
-public class Produk {
+public class Produk { 
+    public static void main(String[] args){
+    }
+
     private String nama;
-    String kategori;
+    public String kategori;
     private double harga;
     private int stok;
 
