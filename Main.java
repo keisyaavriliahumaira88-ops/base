@@ -1,9 +1,8 @@
-
-
 public class Main {
     public static void main(String[] args) {
-        produk p = new produk("Baju" + 100000.0 , 5 , "Uniqlo");
+        Elektronik mesinCuci = new Elektronik("Samsung", 20000, 20, "Alat rumah tangga");
 
-        System.out.println(p.getNama());
-    }
+        mesinCuci.setGaransi();
+        mesinCuci.tampilInfo();
+        }
     }
